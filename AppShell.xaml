@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MeuImc.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MeuImc"
+    Shell.FlyoutBehavior="Flyout"
+    Title="MeuImc">
+
+    <ShellContent
+        Title="Ი︵𐑼 𝔭𝔞́𝔤𝔦𝔫𝔞 𝔦𝔫𝔦𝔠𝔦𝔞𝔩"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>

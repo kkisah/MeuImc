@@ -1,0 +1,49 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MeuImc.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Image
+                Source="catcross.png"
+                HeightRequest="400"
+                Aspect="AspectFit"
+                SemanticProperties.Description="Mascote do .NET" />
+
+            <Label
+                Text="ℭ𝔞𝔩𝔠𝔲𝔩𝔞𝔫𝔡𝔬 IMC 𐔌՞. .՞𐦯"
+                FontSize="24"
+                HorizontalOptions="Center"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Entry
+                x:Name="PesoEntry"
+                Placeholder="P𝔢𝔰𝔬 (k𝔤) ꨄ︎"
+                Keyboard="Numeric"
+                HorizontalOptions="Fill" />
+
+            <Entry
+                x:Name="AlturaEntry"
+                Placeholder="A𝔩𝔱𝔲𝔯𝔞 (𝔠𝔪) ꨄ︎"
+                Keyboard="Numeric"
+                HorizontalOptions="Fill" />
+
+            <Button
+                Text="ℭ𝔞𝔩𝔠𝔲𝔩𝔞𝔯 IMC •𐃷•"
+                Clicked="CalcularButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Label
+                x:Name="ResultadoLabel"
+                Text="ℑ𝔫𝔣𝔬𝔯𝔪𝔢 𝔰𝔢𝔲𝔰 𝔡𝔞𝔡𝔬𝔰 𝔭𝔞𝔯𝔞 𝔠𝔞𝔩𝔠𝔲𝔩𝔞𝔯 𝔬 IMC ₊˚"
+                FontSize="16"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+
